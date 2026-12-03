@@ -43,6 +43,12 @@ h3 {
     font-weight: 600;
     line-height: 1.2
 }
+.bolded{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+
 
 .hidden {
     display: none !important
